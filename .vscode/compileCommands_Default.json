@@ -1,0 +1,42 @@
+[
+	{
+		"file": "C:\\Users\\esaidoune\\Unreal project\\MarchingCubes\\Source\\MarchingCubes\\MarchingCubes.Build.cs",
+		"arguments": [
+			"C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\VC\\Tools\\MSVC\\14.50.35717\\bin\\Hostx64\\x64\\cl.exe",
+			"@C:\\Users\\esaidoune\\Unreal project\\MarchingCubes\\.vscode\\compileCommands_Default\\MarchingCubes.1.rsp"
+		],
+		"directory": "C:\\Program Files\\Epic Games\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "C:\\Users\\esaidoune\\Unreal project\\MarchingCubes\\Source\\MarchingCubes\\MarchingCubes.cpp",
+		"arguments": [
+			"C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\VC\\Tools\\MSVC\\14.50.35717\\bin\\Hostx64\\x64\\cl.exe",
+			"@C:\\Users\\esaidoune\\Unreal project\\MarchingCubes\\.vscode\\compileCommands_Default\\MarchingCubes.1.rsp"
+		],
+		"directory": "C:\\Program Files\\Epic Games\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "C:\\Users\\esaidoune\\Unreal project\\MarchingCubes\\Source\\MarchingCubes\\MarchingCubes.h",
+		"arguments": [
+			"C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\VC\\Tools\\MSVC\\14.50.35717\\bin\\Hostx64\\x64\\cl.exe",
+			"@C:\\Users\\esaidoune\\Unreal project\\MarchingCubes\\.vscode\\compileCommands_Default\\MarchingCubes.1.rsp"
+		],
+		"directory": "C:\\Program Files\\Epic Games\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "C:\\Users\\esaidoune\\Unreal project\\MarchingCubes\\Source\\MarchingCubes\\MyActor.cpp",
+		"arguments": [
+			"C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\VC\\Tools\\MSVC\\14.50.35717\\bin\\Hostx64\\x64\\cl.exe",
+			"@C:\\Users\\esaidoune\\Unreal project\\MarchingCubes\\.vscode\\compileCommands_Default\\MarchingCubes.1.rsp"
+		],
+		"directory": "C:\\Program Files\\Epic Games\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "C:\\Users\\esaidoune\\Unreal project\\MarchingCubes\\Source\\MarchingCubes\\MyActor.h",
+		"arguments": [
+			"C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\VC\\Tools\\MSVC\\14.50.35717\\bin\\Hostx64\\x64\\cl.exe",
+			"@C:\\Users\\esaidoune\\Unreal project\\MarchingCubes\\.vscode\\compileCommands_Default\\MarchingCubes.1.rsp"
+		],
+		"directory": "C:\\Program Files\\Epic Games\\UE_5.6\\Engine\\Source"
+	}
+]
